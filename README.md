@@ -30,11 +30,8 @@
 </div>
 <!--START_SECTION:waka-->
 
-```txt
-From: 23 October 2026 - To: 30 October 2026
-
-No activity tracked
-```
+WakaTime statistics are currently unavailable.  
+Last successful update: **1 November 2026**.
 
 <!--END_SECTION:waka-->
 ---
