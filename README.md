@@ -30,8 +30,13 @@
 </div>
 <!--START_SECTION:waka-->
 
-WakaTime statistics are currently unavailable.  
-Last successful update: **1 November 2026**.
+```txt
+From: 07 December 2026 - To: 14 December 2026
+
+Other                   ███████████████████████▓░   94.98 %
+INI                     ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.14 %
+Bash                    ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.88 %
+```
 
 <!--END_SECTION:waka-->
 ---
